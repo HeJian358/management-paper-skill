@@ -6,12 +6,17 @@
 如果这个 Skill 对你有帮助，欢迎点个 Star⭐
 
 ## 安装
-
-在终端输入以下命令
+手动安装
+```
+1. [点击下载 Skill 压缩包](https://github.com/HeJian358/management-paper-skill/archive/refs/heads/main.zip)，或点击本页面右上方的 **Code → Download ZIP**。
+2. 解压后，将包含 `SKILL.md` 和 `references` 的文件夹重命名为 `management-paper`。
+3. 将文件夹放入所使用的 Agent 的 Skills 目录。
+```
+或 在终端输入以下命令
 ```
 npx skills add HeJian358/management-paper-skill --skill management-paper --global
 ```
-或者把下面的话直接发送给Agent
+或 把下面的话直接发送给Agent
 ```
 请从 https://github.com/HeJian358/management-paper-skill
 安装 management-paper，供当前用户在所有项目中使用。
