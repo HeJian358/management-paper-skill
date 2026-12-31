@@ -8,7 +8,7 @@
 ## 安装
 手动安装
 ```
-1. [点击下载 Skill 压缩包](https://github.com/HeJian358/management-paper-skill/archive/refs/heads/main.zip)，或点击本页面右上方的 **Code → Download ZIP**。
+1. 点击本页面右上方的 **Code → Download ZIP**。
 2. 解压后，将包含 `SKILL.md` 和 `references` 的文件夹重命名为 `management-paper`。
 3. 将文件夹放入所使用的 Agent 的 Skills 目录。
 ```
