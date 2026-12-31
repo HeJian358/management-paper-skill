@@ -25,8 +25,7 @@
 ```
 npx skills add HeJian358/management-paper-skill --skill management-paper --global
 ```
-or
-把下面的话直接发送给Agent
+或者把下面的话直接发送给Agent
 ```
 请从 https://github.com/HeJian358/management-paper-skill
 安装 management-paper，供当前用户在所有项目中使用。
